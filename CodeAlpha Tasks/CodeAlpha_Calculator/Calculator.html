@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="Calculator.css">
+</head>
+<body>
+
+<h1 class="simple-title">CALCULATOR</h1>
+
+<div class="calculator">
+
+    <input type="text" id="display" readonly>
+
+    <div class="buttons">
+
+        <button type="button" class="clear" onclick="clearScreen()">C</button>
+        <button type="button" class="clear" onclick="deleteLast()">DEL</button>
+        <button type="button" class="operator" onclick="addValue('/')">/</button>
+        <button type="button" class="operator" onclick="addValue('*')">*</button>
+
+        <button type="button" class="number" onclick="addValue('7')">7</button>
+        <button type="button" class="number" onclick="addValue('8')">8</button>
+        <button type="button" class="number" onclick="addValue('9')">9</button>
+        <button type="button" class="operator" onclick="addValue('-')">-</button>
+
+        <button type="button" class="number" onclick="addValue('4')">4</button>
+        <button type="button" class="number" onclick="addValue('5')">5</button>
+        <button type="button" class="number" onclick="addValue('6')">6</button>
+        <button type="button" class="operator" onclick="addValue('+')">+</button>
+
+        <button type="button" class="number" onclick="addValue('1')">1</button>
+        <button type="button" class="number" onclick="addValue('2')">2</button>
+        <button type="button" class="number" onclick="addValue('3')">3</button>
+        <button type="button" class="equal" onclick="calculate()">=</button>
+
+        <button type="button" class="number" onclick="addValue('0')">0</button>
+        <button type="button" class="number" onclick="addValue('.')">.</button>
+
+    </div>
+
+</div>
+
+<script src="Calculator.js"></script>
+
+</body>
+</html>
